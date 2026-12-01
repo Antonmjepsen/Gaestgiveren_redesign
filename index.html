@@ -1,13 +1,84 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="da">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Forside</title>
-  </head>
-  <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gæsten</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="#forside"><img class="logo" src="images/logo.svg" alt="Gæsten"></a>
+    <button class="menu-toggle" aria-label="Åbn menu" aria-expanded="false" aria-controls="navigation">☰</button>
+    <nav id="navigation">
+      <a href="#koncerter">Koncerter</a>
+      <a href="#mad">Mad</a>
+      <!-- Replace these placeholder links with your own pages -->
+      <a href="#">Folkemødet</a>
+      <a href="#kontakt">Om os</a>
+      <a href="#">Ingolfs Kaffebar</a>
+    </nav>
+  </header>
+  <main>
+    <section class="split hero" id="forside">
+      <div class="content">
+        <div class="small-images">
+          <img src="images/food-1.jpg" alt="Mad på Gæsten">
+          <img src="images/food-2.jpg" alt="Bornholmske råvarer">
+        </div>
+        <p>De pragtfulde bornholmske råvarer dufter fra smedens store, smukke grill. De dygtige kokke er i fuld gang på terrassen. Sjældne vine serveres ved langbordene. Andre drikker store bornholmske og udenlandske fadøl. Der er hygge i hele haven, og snart går koncerterne i gang.</p>
+        <h1>Sprøde somre på Gæsten</h1>
+        <a class="button" href="#koncerter">Køb billetter her</a>
+      </div>
+      <img class="section-image" src="images/hero.jpg" alt="Sommerkoncert i haven">
+    </section>
+    <section class="split concert" id="koncerter">
+      <img class="section-image" src="images/concert.jpg" alt="Koncert på Gæsten">
+      <div class="content dark">
+        <h2>Koncert program</h2>
+        <p>Vi er så stolte af og glade for endelig at kunne løfte sløret for dette års sommerprogram.</p>
+        <p>Vi glæder os helt enormt til at byde jer velkommen på den lille gård – til store koncerter under åben himmel fuld af kærlighed og nærvær.</p>
+        <a class="button" href="#">Se program</a>
+        <img class="star" src="images/star.svg" alt="">
+      </div>
+    </section>
+    <section class="split food" id="mad">
+      <div class="content">
+        <h2>Haven er fuld med borde og bænke</h2>
+        <p>På koncertdage serverer vi Gæstens Sommermenu og Gæstens Sommermenu vegetar.</p>
+        <p>I år prøver vi noget nyt med tre eksklusive langbordsmiddage (med kæmpe langbord gennem hele haven).<br>Her vil vi komme tættere på Gæstens stærke køkkenhold og de fantastiske bornholmske råvarer. Disse eksklusive middage (med begrænset billetsalg) består af tre serveringer ved langbordet.</p>
+        <p>Vi glæder os meget til at bespise jer.</p>
+        <a class="button" href="#">Madsalg på Ticketmaster</a>
+      </div>
+      <img class="section-image" src="images/dinner.jpg" alt="Sommermenu">
+    </section>
+    <section class="instagram dark">
+      <div class="instagram-text">
+        <h2>Følg med på vores Instagram</h2>
+        <p>Vi viser jer også de dovne sommermorgener, de vilde aftener, de skøre påfund, de pæne popstjerner, pindsvinene efter koncert og alt det andet herlige liv, der opstår, når Gæstgiveren for alvor vågner.</p>
+      </div>
+      <a class="gallery" href="https://www.instagram.com/gaesten/" aria-label="Gæsten på Instagram">
+        <img src="images/instagram-1.jpg" alt="Sommermad">
+        <img src="images/instagram-2.jpg" alt="Køkkenet">
+        <img src="images/instagram-3.jpg" alt="Koncertstemning">
+        <img src="images/instagram-4.jpg" alt="Kokkene">
+      </a>
+    </section>
+  </main>
+  <footer id="kontakt">
+    <div>
+      <h2>Find og kontakt os</h2>
+      <div class="contact-details">
+        <strong>Adresse</strong><span>Theaterstræde 2, 3770 Allinge (Indgang fra Nørregade 7)</span>
+        <strong>Telefon</strong><a href="tel:+4556956230">+45 56 95 62 30</a>
+        <strong>Mail</strong><a href="mailto:info@gaestgiveren.dk">info@gaestgiveren.dk</a>
+      </div>
+      <h3>Sociale Medier</h3>
+      <a class="social" href="https://www.instagram.com/gaesten/">◎ &nbsp; @gaesten</a>
+      <a class="social" href="#">f &nbsp; Gæstgiveren</a>
+    </div>
+    <img class="juggler" src="images/juggler.svg" alt="">
+  </footer>
+</body>
 </html>
