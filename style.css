@@ -33,7 +33,7 @@ a {
   text-decoration: none;
 }
 a:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
 header {
   display: flex;
@@ -124,17 +124,39 @@ p {
   color: var(--blue);
   padding: 13px 36px;
   border-radius: 4px;
+  border: 1px solid transparent;
   text-transform: uppercase;
   font-size: 22px;
   text-align: center;
   margin-top: 22px;
-  position: relative;
-  z-index: 1;
+  transition: all 0.3s ease-in-out;
 }
+
 .button:hover {
-  background: #ff9fdb;
-  text-decoration: none;
+  background: #fff4fb;
+  border-color: var(--blue);
 }
+
+.button2 {
+  display: inline-block;
+  background: var(--pink);
+  color: var(--blue);
+  padding: 13px 36px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  text-transform: uppercase;
+  font-size: 22px;
+  text-align: center;
+  margin-top: 22px;
+  transition: all 0.3s ease-in-out;
+}
+
+.button2:hover {
+  background: #082269;
+  border-color: var(--pink);
+  color: var(--pink);
+}
+
 .dark {
   background: var(--blue);
   color: var(--pink);
