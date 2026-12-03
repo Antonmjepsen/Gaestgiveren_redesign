@@ -5,6 +5,11 @@
   --pink: #f77dcc;
   --heading-font: Impact, "Arial Narrow", sans-serif;
 }
+body {
+  cursor:
+    url("images/cursor.svg") 0 0,
+    auto;
+}
 h1,
 h2,
 h3 {
