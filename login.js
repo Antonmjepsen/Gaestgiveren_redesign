@@ -1,4 +1,4 @@
-const password = "gaesten2026";
+const password = "bornholm";
 
 if (sessionStorage.getItem("loggedIn") !== "true") {
   let input = prompt("Indtast adgangskode:");
